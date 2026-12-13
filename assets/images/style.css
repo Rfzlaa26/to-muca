@@ -1,0 +1,320 @@
+
+/* =================================
+   SAMUEL.EXE - BIRTHDAY EDITION
+   Departamento de Homenagens
+================================= */
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #e6d8f3 0%,
+        #f7edf8 50%,
+        #dfd0f0 100%
+    );
+
+    color: #392847;
+    font-family: 'Georgia', serif;
+    padding: 30px 15px;
+    min-height: 100vh;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* CABEÇALHO */
+
+header {
+    text-align: center;
+    margin: 20px auto 35px;
+    max-width: 900px;
+}
+
+header p:first-child {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #79509a;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: clamp(25px, 5vw, 43px);
+    color: #582c78;
+    margin: 15px 0;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 0 #d8c0ed;
+    letter-spacing: 1px;
+}
+
+header p:last-child {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #78618a;
+}
+
+/* DOCUMENTO PRINCIPAL */
+
+main {
+    max-width: 850px;
+    margin: auto;
+}
+
+#inicio {
+    background: #fffaff;
+    padding: 55px;
+    border: 1px solid #c9addf;
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(76, 43, 101, 0.12),
+        0 2px 8px rgba(76, 43, 101, 0.05);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* DETALHE DECORATIVO */
+
+#inicio::before {
+    content: "DOCUMENTO CONFIDENCIAL";
+    display: block;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a787c0;
+    margin-bottom: 30px;
+}
+
+/* KUROMI */
+
+.kuromi {
+    display: block;
+    width: 155px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 25px;
+
+    filter: drop-shadow(
+        0 6px 7px rgba(100, 50, 130, 0.18)
+    );
+
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* TEXTOS DO COMUNICADO */
+
+#inicio h2 {
+    color: #67378a;
+    font-size: 25px;
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+#inicio p {
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 22px;
+    color: #493b52;
+}
+
+#inicio h3 {
+    color: #67378a;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+
+/* BOTÃO */
+
+button {
+    display: block;
+    margin: 35px auto 0;
+    padding: 15px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #8050a5,
+        #67368d
+    );
+
+    color: white;
+    border: 1px solid #542a76;
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 10px rgba(91, 49, 123, 0.18);
+
+    transition: all 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+    background: linear-gradient(
+        135deg,
+        #986cba,
+        #7949a0
+    );
+
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(91, 49, 123, 0.25);
+}
+
+button:disabled {
+    opacity: 1;
+}
+
+/* TERMO DE CIÊNCIA */
+
+#teste {
+    background: #fbf5fd;
+    border: 1px dashed #b99bd1;
+    border-radius: 15px;
+    padding: 35px;
+    margin-top: 30px;
+    text-align: center;
+
+    box-shadow: 0 5px 18px rgba(76, 43, 101, 0.08);
+
+    animation: aparecer 0.8s ease;
+}
+
+#teste h2 {
+    color: #704295;
+    margin-bottom: 18px;
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+#teste p {
+    font-size: 15px;
+    color: #65516f;
+    line-height: 1.8;
+}
+
+/* FOTO DA AMIZADE */
+
+#fotoAmizade {
+    margin-top: 30px;
+    animation: aparecer 1s ease;
+}
+
+#fotoAmizade h3 {
+    color: #67378a;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.foto-amizade {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 0 auto 20px;
+
+    border: 5px solid #fffaff;
+    border-radius: 14px;
+
+    box-shadow:
+        0 6px 20px rgba(76, 43, 101, 0.16),
+        0 0 0 1px #d9c5e9;
+}
+
+/* ANIMAÇÃO DE ENTRADA */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    margin: 35px auto 15px;
+    color: #78618a;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    line-height: 2;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        letter-spacing: 0;
+    }
+
+    #inicio {
+        padding: 30px 22px;
+    }
+
+    .kuromi {
+        width: 125px;
+    }
+
+    #inicio p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    #inicio h2 {
+        font-size: 21px;
+    }
+
+    #teste {
+        padding: 25px 18px;
+    }
+
+    .foto-amizade {
+        max-width: 100%;
+    }
+
+    
+}
+/* DATA DO DOCUMENTO */
+
+#inicio p:last-of-type {
+    color: #8050a5;
+    font-weight: bold;
+    text-align: right;
+    letter-spacing: 1px;
+    font-size: 14px;
+    margin-top: 25px;
+}
